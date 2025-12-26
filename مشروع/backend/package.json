@@ -1,0 +1,20 @@
+{
+  "name": "simple-backend",
+  "version": "0.1.0",
+  "description": "Lightweight backend for the educational app (optional)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:mysql": "node server.mysql.js",
+    "migrate": "node migrate-db.js",
+    "hash:passwords": "node hash-passwords.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.5.2",
+    "dotenv": "^16.0.3",
+    "bcryptjs": "^2.4.3",
+    "argon2": "^0.31.0",
+    "cors": "^2.8.5"
+  }
+}

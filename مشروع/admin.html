@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>لوحة الإدارة</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo"><div class="logo-icon">ن</div><div class="logo-text">لوحة الإدارة</div></div>
+      <div class="nav-links">
+        <a href="indks.html" class="nav-link">الواجهة</a>
+        <a href="#" class="nav-link active">الإدارة</a>
+      </div>
+      <div class="user-bar" id="userBar">
+        <span id="userName"></span>
+        <button class="logout-btn" onclick="logout()">تسجيل الخروج</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="admin-tabs">
+      <button id="tab-grades" class="tab active">الصفوف</button>
+      <button id="tab-stats" class="tab">الإحصائيات</button>
+      <button id="tab-users" class="tab">المستخدمون</button>
+    </div>
+
+    <div id="panel-grades" class="admin-panel">
+      <h2>إدارة الصفوف الدراسية</h2>
+      <div id="gradesList"></div>
+
+      <h3>إضافة صف جديد</h3>
+      <form id="addGradeForm">
+        <label>الاسم: <input id="gradeName" required></label>
+        <label>الكود: <input id="gradeCode"></label>
+        <label>الوصف: <input id="gradeDesc"></label>
+        <button type="submit">إضافة</button>
+      </form>
+
+      <hr>
+      <div id="gradeContentArea"></div>
+
+      <hr>
+      <h3>إدارة تصنيفات القواعد النحوية</h3>
+      <div id="grammarList">جارٍ التحميل...</div>
+      <form id="addGrammarForm">
+        <label>اسم التصنيف: <input id="grammarName" required></label>
+        <button type="submit">إضافة تصنيف</button>
+      </form>
+    </div>
+
+    <div id="panel-stats" class="admin-panel" style="display:none">
+      <h2>الإحصائيات المجمّعة</h2>ركز عدل هاي الأشيا 
+      <div id="aggregatedArea">جارٍ التحميل...</div>
+      <div id="globalRuleStatsArea">جارٍ التحميل...</div>
+      <h3>سجل النشاط الأخير</h3>
+      <div id="activityArea">جارٍ التحميل...</div>
+    </div>
+
+    <div id="panel-users" class="admin-panel" style="display:none">
+      <h2>إدارة المستخدمين</h2>
+      <div id="usersArea">جارٍ التحميل...</div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
